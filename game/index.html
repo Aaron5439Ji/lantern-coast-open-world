@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Coast — an open-world crossing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="hud">
+  <div id="title">🏮 Lantern Coast</div>
+  <div id="quest"><div id="quest-title">Quest</div><div id="quest-text"></div><div id="quest-dist"></div></div>
+  <div id="status"><span id="mode">On foot</span> · <span id="speed">0</span> · 🐚 <span id="shells">0</span></div>
+  <div id="hint">WASD / arrows move · Shift sprint · E drive cart · Click set waypoint · M map</div>
+  <div id="toast"></div>
+  <div id="banner"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
